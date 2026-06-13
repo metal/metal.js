@@ -1,6 +1,9 @@
 {
   "name": "metal-web-component",
   "version": "2.16.9",
+  "bugs": {
+    "url": "https://github.com/metal/metal.js/issues"
+  },
   "description": "Web component (CustomElement) registration for Metal.js components.",
   "license": "BSD-3-Clause",
   "repository": "https://github.com/metal/metal.js/tree/master/packages/metal-web-component",

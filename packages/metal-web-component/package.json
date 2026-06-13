@@ -4,6 +4,10 @@
   "description": "Web component (CustomElement) registration for Metal.js components.",
   "license": "BSD-3-Clause",
   "repository": "https://github.com/metal/metal.js/tree/master/packages/metal-web-component",
+  "homepage": "https://github.com/metal/metal.js/tree/master/packages/metal-web-component#readme",
+  "bugs": {
+    "url": "https://github.com/metal/metal.js/issues"
+  },
   "engines": {
     "node": ">=0.10.0",
     "npm": ">=3.0.0"
